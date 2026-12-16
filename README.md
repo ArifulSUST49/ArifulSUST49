@@ -1,33 +1,18 @@
-# Hi there 👋, I'm MD. Ariful Islam
-## Studied Software Engineering at Shahjalal University of Science and Technology,Sylhet.
-Always trying to developed my own skills.
-
-- 🔭 I’m currently working on this page. 
-- 🌱 I’m currently learning Java,Java Script & MySQL 
-- 📫 How to reach me: https://www.facebook.com/me/, https://github.com/ArifulSUST49 
+# 💫 MD.ARIFUL ISLAM:
+🛠️ I’m currently working as a Front-End Developer at SoftMinion Ltd., building scalable and responsive web applications using Next.js, React.js, TypeScript, and Tailwind CSS.<br><br>🤝 I’m interested in collaborating on web development projects where clean UI, maintainable code, performance, and real-world user experience matter.<br><br>💡 I enjoy transforming designs into pixel-perfect interfaces, integrating REST APIs, developing useful dashboard experiences, and building reliable frontend applications.<br><br>🌱 I’m continuously improving my skills in Next.js, TypeScript, frontend performance optimization, API integration, and full-stack web development.<br><br>💬 Ask me about React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, REST APIs, Node.js, Express.js, MongoDB, and MySQL.<br><br><br>⚡ Fun fact<br>I’ve solved 500+ algorithmic problems across Codeforces, UVA, CodeChef, LeetCode, and HackerRank. I was also part of a team selected among the Top 100 teams at Code Samurai BD Hackathon 2024 and secured 11th position among 200+ teams at the bdapps National Hackathon 2022 (Sylhet regional).<br><h2>🎓 Education:</h2><p><br>  <strong>Shahjalal University of Science and Technology</strong>, Sylhet, Bangladesh<br><br>  <em>Software Engineering</em>, Jan'19 – Jan'24<br><br>  Institute of Information and Communication Technology (IICT)<br><br>  <strong>Bachelor of Science in Software Engineering</strong> • <strong>CGPA: 3.41/4.00</strong> <br></p>
 
 
-👨‍💻 About Me
-I'm MD. Ariful Islam, a Software Engineering graduate from
-Shahjalal University of Science & Technology (SUST) and a Front-End
-Developer at SoftMinion Ltd.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arifswe49) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sust.arifulislam@gmail.com) 
 
-I enjoy turning ideas and design concepts into clean, responsive, and
-practical web experiences. My work focuses on modern frontend
-development with Next.js, React, TypeScript, and Tailwind CSS. I
-also have experience integrating REST APIs, working with backend
-technologies and databases, implementing payment workflows, and
-developing serverless functions with AWS.
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ArifulSUST49&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=ArifulSUST49&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ArifulSUST49&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-I value readable code, thoughtful UI/UX, performance, and continuous
-learning.
-- 💼 Current role: Front-End Developer at SoftMinion Ltd.
-- 🎓 Education: B.Sc. in Software Engineering, SUST
-- 🌱 Core focus: React.js, Next.js, TypeScript, and modern web
-  development
-- 🧩 Problem solving: 500+ programming problems solved
-- 📫 Contact: sust.arifulislam@gmail.com
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/ArifulSUST49)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/md-ariful-islam-1b74211a9?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B9W7SXy4GT0aajyybvk2L9Q%3D%3D/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/me/)  
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ArifulSUST49)
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
