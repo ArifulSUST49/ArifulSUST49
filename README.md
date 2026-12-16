@@ -31,4 +31,3 @@ learning.
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=ArifulSUST49)
 
-![Profile views](https://gpvc.arturio.dev/ArifulSUST49)  
